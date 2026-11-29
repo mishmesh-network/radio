@@ -9,7 +9,7 @@ Newest entries at the top. Each dated topic has a folder `YYYY-MM-DD <topic>` in
 - **Files (firmware & software)/**: downloaded programs, firmware, tools, with SHA256SUMS.txt and a sources README
 - Root: Equipment sheet, the original prompt, the OpenGD77-on-DM-32 PDF
 - `Radio-Archive` (separate folder next to Radio, formerly `_Archiwum duplikatów` inside it): archived duplicates
-- GitHub `porczynski/radio`: English-only summary
+- GitHub [`mishmashmesh/radio`](https://github.com/mishmashmesh/radio): English-only summary
 
 ## 2026-11-27
 
