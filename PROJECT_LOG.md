@@ -11,6 +11,10 @@ Newest entries at the top. Each dated topic has a folder `YYYY-MM-DD <topic>` in
 - `Radio-Archive` (separate folder next to Radio, formerly `_Archiwum duplikatów` inside it): archived duplicates
 - GitHub [`mishmashmesh/radio`](https://github.com/mishmashmesh/radio): English-only summary
 
+## 2026-12-01
+
+- **Old phones in MMN**: analysis of three roles for unused smartphones (Phone Gate: controller of a LoRa or amateur radio; Phone Spot: local hotspot; Phone Box: phone instead of a Raspberry Pi next to a stock router), the "stronger external antenna" question, Android vs iOS, existing and proposed apps, and an estimate of about 1.0 billion usable old smartphones worldwide (range 0.35 to 2.7 billion, about twice the unused routers). Summary: [docs/mishmash-mesh/2026-12-01-old-phones.md](docs/mishmash-mesh/2026-12-01-old-phones.md). EN and PL documents in MishMash Mesh/2026-12-01 on Drive; new "Old phones" tab in the router estimate spreadsheet.
+
 ## 2026-11-27
 
 - **DM-32UV firmware research**: report "Baofeng DM-32UV: firmware change, accessories, repeaters, alternatives" (EN/2026-11-27 DM-32UV, PL/2026-11-27 DM-32UV).
