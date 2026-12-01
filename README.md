@@ -37,3 +37,9 @@ Each document has exactly one current version. Older copies were moved to the `_
 ## Safety
 
 Flashing radio firmware can brick the device. Always back up both flash chips first. Transmitting requires the appropriate licence; respect band plans and local regulations.
+
+## License
+
+Text and documents in this repository are licensed under [Creative Commons Attribution-ShareAlike 4.0](LICENSE) (CC BY-SA 4.0). Third-party files, firmware and trademarks referenced here belong to their owners and are not covered by this license.
+
+Contributing, code of conduct, security policy and support: see the organization defaults in [mishmashmesh/.github](https://github.com/mishmashmesh/.github).
