@@ -13,6 +13,7 @@ The main workspace (with Polish translations, working notes and downloaded binar
 | 2026-11-27 | MishMash Mesh (MMN): public manifesto | [docs/mishmash-mesh/MANIFESTO.md](docs/mishmash-mesh/MANIFESTO.md) |
 | 2026-11-27 | MishMash Mesh (MMN): analysis of similar projects, comparison tables, blockchain ideas, pros/cons, open questions | [docs/mishmash-mesh/2026-11-27-analysis.md](docs/mishmash-mesh/2026-11-27-analysis.md) |
 | 2026-11-27 | MishMash Mesh (MMN): estimate of unused Wi-Fi routers worldwide (technology, vendors, flashability, USB, ISP lock, number of ISPs) | [docs/mishmash-mesh/2026-11-27-unused-routers-estimate.md](docs/mishmash-mesh/2026-11-27-unused-routers-estimate.md) |
+| 2026-12-01 | MishMash Mesh (MMN): old phones as nodes, radio controllers and antenna stations; Android/iOS apps; estimate of unused phones worldwide | [docs/mishmash-mesh/2026-12-01-old-phones.md](docs/mishmash-mesh/2026-12-01-old-phones.md) |
 
 See [PROJECT_LOG.md](PROJECT_LOG.md) for the chronological log.
 
@@ -30,6 +31,7 @@ Each document has exactly one current version. Older copies were moved to the `_
 | MMN unused routers estimate (doc and spreadsheet) | [Unused Wi-Fi routers worldwide: estimate](https://docs.google.com/document/d/1CwVSLFvLTLeaBx-r2Y7mXRBBJ5dMzFZTcmTYvWsgKVc/edit), [estimate model](https://docs.google.com/spreadsheets/d/18IXAK-AL6SkNswFpWij04_VIuez-GZylh4jE8JyALT8/edit) | [Nieużywane routery Wi-Fi na świecie: szacunek](https://docs.google.com/document/d/12TEWIJ-AWpgiGGRcexfq6LW7EV-s12GbPTbaQt0LBs0/edit), [model szacunkowy](https://docs.google.com/spreadsheets/d/1VsJnsEQrWZmswMKKx-DjRDyzfolddWvGCkQRdNpixm4/edit) |
 | DM-32UV report | [Baofeng DM-32UV report](https://docs.google.com/document/d/1oVhfB1xnGUIu9Pp6tdlyoj1qRtL9X89_gjjGNTa4BxY/edit) | [Raport DM-32UV](https://docs.google.com/document/d/15NpMLLYadY98E209LlAjnpK7BZCOYfujARosbaA8dME/edit) |
 | DM-32UV files: sources and checksums | [README – sources, checksums, missing files](https://docs.google.com/document/d/10wAiW5PQU011OghQswOgQtKbjsr_02DYJ38rERLlvnc/edit) (Files/) | |
+| MMN old phones (analysis and estimate) | [MMN – Old phones as network nodes, radio controllers and antenna stations](https://docs.google.com/document/d/1CcQG83xgM2hVY8gzcKgrLkfjQ6vPcr-WkTILdL6v9FY/edit) | [MMN – Stare telefony jako węzły sieci, sterowniki radiostacji i stacje z anteną](https://docs.google.com/document/d/1M7-o6wOzxgKXgrG0o26YWHrJo1w09qN8lb5JddUmqdk/edit) |
 | Project log | [Project log](https://docs.google.com/document/d/1Tnqaq-iAXWi76ym8H6JYt4FIasM5HEVj0_DGkKyHO-Q/edit) | [Dziennik projektu](https://docs.google.com/document/d/10PAtDlK6nKm6ZzjluoDHg1NRiaMOM7HS1OBZlyJpkUU/edit) |
 
 ## Safety
