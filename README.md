@@ -2,6 +2,8 @@
 
 Notes, research and tooling on radio receivers and transceivers (FM/AM, CB, PMR, DMR), modifications, amateur radio, mesh networks and related technologies.
 
+The mesh network notes belong to [MishMesh Network](https://mishmesh.network) (MMN, formerly MishMash Mesh); they live in [docs/mishmesh/](docs/mishmesh/).
+
 The main workspace (with Polish translations, working notes and downloaded binaries) lives on Google Drive. This repository holds the English summaries only.
 
 ## Contents
@@ -10,10 +12,10 @@ The main workspace (with Polish translations, working notes and downloaded binar
 |---|---|---|
 | 2026-11-27 | Baofeng DM-32UV: firmware change (stock, OpenGD77/OpenDM32, OpenDMR), accessories, repeaters, alternative radios, radio/internet/mesh bridges | [docs/2026-11-27-dm-32uv/report.md](docs/2026-11-27-dm-32uv/report.md) |
 | 2026-11-27 | DM-32UV downloaded files: sources and SHA256 checksums (binaries are not stored in git) | [files/2026-11-27-dm-32uv/](files/2026-11-27-dm-32uv/) |
-| 2026-11-27 | MishMash Mesh (MMN): public manifesto | [docs/mishmash-mesh/MANIFESTO.md](docs/mishmash-mesh/MANIFESTO.md) |
-| 2026-11-27 | MishMash Mesh (MMN): analysis of similar projects, comparison tables, blockchain ideas, pros/cons, open questions | [docs/mishmash-mesh/2026-11-27-analysis.md](docs/mishmash-mesh/2026-11-27-analysis.md) |
-| 2026-11-27 | MishMash Mesh (MMN): estimate of unused Wi-Fi routers worldwide (technology, vendors, flashability, USB, ISP lock, number of ISPs) | [docs/mishmash-mesh/2026-11-27-unused-routers-estimate.md](docs/mishmash-mesh/2026-11-27-unused-routers-estimate.md) |
-| 2026-12-01 | MishMash Mesh (MMN): old phones as nodes, radio controllers and antenna stations; Android/iOS apps; estimate of unused phones worldwide | [docs/mishmash-mesh/2026-12-01-old-phones.md](docs/mishmash-mesh/2026-12-01-old-phones.md) |
+| 2026-11-27 | MishMesh Network (MMN): public manifesto | [docs/mishmesh/MANIFESTO.md](docs/mishmesh/MANIFESTO.md) |
+| 2026-11-27 | MishMesh Network (MMN): analysis of similar projects, comparison tables, blockchain ideas, pros/cons, open questions | [docs/mishmesh/2026-11-27-analysis.md](docs/mishmesh/2026-11-27-analysis.md) |
+| 2026-11-27 | MishMesh Network (MMN): estimate of unused Wi-Fi routers worldwide (technology, vendors, flashability, USB, ISP lock, number of ISPs) | [docs/mishmesh/2026-11-27-unused-routers-estimate.md](docs/mishmesh/2026-11-27-unused-routers-estimate.md) |
+| 2026-12-01 | MishMesh Network (MMN): old phones as nodes, radio controllers and antenna stations; Android/iOS apps; estimate of unused phones worldwide | [docs/mishmesh/2026-12-01-old-phones.md](docs/mishmesh/2026-12-01-old-phones.md) |
 
 See [PROJECT_LOG.md](PROJECT_LOG.md) for the chronological log.
 
@@ -23,7 +25,7 @@ Each document has exactly one current version. Older copies were moved to the `_
 
 | Document | English (EN/) | Polish (PL/) |
 |---|---|---|
-| MMN manifesto | [MishMash Mesh Manifesto](https://docs.google.com/document/d/1qsYk5HEpyoXXvBmaePOwq6WL0KkZLCXShTyOjpgBqkI/edit) | [Manifest MishMash Mesh](https://docs.google.com/document/d/1V-3Xy-Md2uAZ6FfoRPLf6Nya-DSbbAlrhpNPkNJB2_Q/edit) |
+| MMN manifesto | [MishMesh Network Manifesto](https://docs.google.com/document/d/1qsYk5HEpyoXXvBmaePOwq6WL0KkZLCXShTyOjpgBqkI/edit) | [Manifest MishMesh Network](https://docs.google.com/document/d/1V-3Xy-Md2uAZ6FfoRPLf6Nya-DSbbAlrhpNPkNJB2_Q/edit) |
 | MMN working assumptions and ideas | (Polish only by design) | [MMN – Założenia i pomysły](https://docs.google.com/document/d/1esSNRfnlg_Xv7fQ9B7EUS916asu9p5oNgTBWGgd2HAk/edit) |
 | MMN analysis, opinion and questions | [2026-11-27 MMN Analysis](https://docs.google.com/document/d/1qYDQ8aZbJZI_6jpjiBL3fB1ujfPH4HaaD-FZhcqHvEE/edit) | [2026-11-27 Analiza MMN](https://docs.google.com/document/d/1haj_G2wX_vG_0lf0I8rMpSdoEFVAamCIrlQopT9by4E/edit) |
 | MMN research: mesh networks | [Research – mesh networks](https://docs.google.com/document/d/1v0lk22NbJA9MnmzqaxED_6jf0sp8csLb5lCYSqmZ65A/edit) | [Research – sieci mesh](https://docs.google.com/document/d/1g4Wes6VoDwlh2zX2XwuNDmEIZ4w8GtOGDLE2u16tZq8/edit) |
@@ -42,4 +44,4 @@ Flashing radio firmware can brick the device. Always back up both flash chips fi
 
 Text and documents in this repository are licensed under [Creative Commons Attribution-ShareAlike 4.0](LICENSE) (CC BY-SA 4.0). Third-party files, firmware and trademarks referenced here belong to their owners and are not covered by this license.
 
-Contributing, code of conduct, security policy and support: see the organization defaults in [mishmashmesh/.github](https://github.com/mishmashmesh/.github).
+Contributing, code of conduct, security policy and support: see the organization defaults in [mishmesh-network/.github](https://github.com/mishmesh-network/.github).
