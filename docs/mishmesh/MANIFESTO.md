@@ -1,6 +1,6 @@
-# The MishMash Mesh Manifesto (MMN)
+# The MishMesh Network Manifesto (MMN)
 
-*Draft 0.1 · 2026-11-27 · mishmashmesh.net · mishmashmesh.network · Licence: CC BY-SA 4.0*
+*Draft 0.1 · 2026-11-27, name updated 2026-12-02 · [mishmesh.network](https://mishmesh.network) · Licence: CC BY-SA 4.0*
 
 ## Why
 
@@ -8,9 +8,9 @@ The internet and mobile networks have become the bloodstream of our lives. When 
 
 We believe **connectivity is a commons**. It should not depend on one operator, one cable or one switch.
 
-## What MishMash Mesh is
+## What MishMesh Network is
 
-MishMash Mesh is an open, grassroots network built by people from what they already own: old WiFi routers, cheap single-board computers, LoRa modules and two-way radios.
+MishMesh Network is an open, grassroots network built by people from what they already own: old WiFi routers, cheap single-board computers, LoRa modules and two-way radios.
 
 Every MMN node broadcasts an `MMN-…` hotspot. Anyone who joins it can write, talk and share information with others on the network, **even when the internet and cell towers are down**.
 
@@ -71,4 +71,4 @@ Want more? Add a LoRa module, a CB or amateur radio interface, or a GSM modem to
 
 **Connectivity belongs to people. Let's build it together.**
 
-*MishMash Mesh: every router can be a bridge.*
+*MishMesh: every router can be a bridge.*

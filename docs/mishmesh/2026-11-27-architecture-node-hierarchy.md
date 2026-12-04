@@ -1,5 +1,7 @@
 # MMN – Architecture and node hierarchy (summary)
 
+> Note (2026-12-02): the project was renamed to MishMesh Network (https://mishmesh.network).
+
 2026-11-27 · Status: proposal for discussion. Full documents (EN first, PL second) are on Google Drive: "MMN – Architecture and node hierarchy" (EN/MishMash Mesh/2026-11-27) and "MMN – Architektura i hierarchia węzłów" (PL/MishMash Mesh/2026-11-27).
 
 ## Starting point
