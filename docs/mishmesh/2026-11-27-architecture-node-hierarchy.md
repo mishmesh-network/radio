@@ -18,7 +18,7 @@ Most home routers cannot be flashed and have no SSH, API, bridge or client mode.
 
 ## Key security and legal points
 
-- Router credentials stay on the local microcomputer and never go to mishmashmesh.net.
+- Router credentials stay on the local microcomputer and never go to mishmesh.network (formerly mishmashmesh.net).
 - Old routers are treated as untrusted: end-to-end encryption above them, WPS and remote admin off, no WAN.
 - Phase 1 uses only spare routers without internet, so ISP terms against sharing a connection do not apply. Users must state they own the device (ISP routers are often leased).
 - Providing internet access to the public as a service may fall under the EECC / Polish Electronic Communications Law (UKE registration). Internet exits are the main legal risk. To be checked with a lawyer.
