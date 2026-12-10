@@ -11,6 +11,10 @@ Newest entries at the top. Each dated topic has a folder `YYYY-MM-DD <topic>` in
 - `Radio-Archive` (separate folder next to Radio, formerly `_Archiwum duplikatów` inside it): archived duplicates
 - GitHub [`mishmesh-network/radio`](https://github.com/mishmesh-network/radio): English-only summary
 
+## 2026-12-10
+
+- **Names unified**: "MMN" is retired. **MishMesh** is used in text and **MM** (`mm`) in technology (names under `*.mm.internal`, `mm-agent`, SSIDs `MM-xxxx`). Element names (Spot, Box, Node, Anchor, Gate, Bridge, Island, Region, Core) are English proper names in every language. Names, abbreviations, glossary and a white-label plan: Drive EN/MishMesh Network/2026-12-10 and PL/MishMesh Network/2026-12-10; glossary in [mishmesh-network/net](https://github.com/mishmesh-network/net/blob/main/docs/glossary.md).
+
 ## 2026-12-02
 
 - **Project renamed**: MishMash Mesh is now **MishMesh Network** (short name MMN unchanged); main domain [mishmesh.network](https://mishmesh.network), GitHub organization [`mishmesh-network`](https://github.com/mishmesh-network), YouTube [@mishmesh.network](https://www.youtube.com/@mishmesh.network). The repository folder `docs/mishmash-mesh/` was moved to [docs/mishmesh/](docs/mishmesh/) and links were updated. Dated documents and older log entries keep the old name as history; the dated analyses carry a short rename note.
