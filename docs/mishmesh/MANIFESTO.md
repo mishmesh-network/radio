@@ -1,4 +1,4 @@
-# The MishMesh Network Manifesto (MMN)
+# The MishMesh Network Manifesto (MishMesh)
 
 *Draft 0.1 · 2026-11-27, name updated 2026-12-02 · [mishmesh.network](https://mishmesh.network) · Licence: CC BY-SA 4.0*
 
@@ -12,9 +12,9 @@ We believe **connectivity is a commons**. It should not depend on one operator, 
 
 MishMesh Network is an open, grassroots network built by people from what they already own: old WiFi routers, cheap single-board computers, LoRa modules and two-way radios.
 
-Every MMN node broadcasts an `MMN-…` hotspot. Anyone who joins it can write, talk and share information with others on the network, **even when the internet and cell towers are down**.
+Every MishMesh node broadcasts an `MM-…` hotspot. Anyone who joins it can write, talk and share information with others on the network, **even when the internet and cell towers are down**.
 
-MMN does not reinvent everything. **We connect what already exists:** WiFi mesh, Meshtastic, MeshCore, Reticulum, amateur radio, CB and FM, SMS, the internet and messaging apps, into one network with one simple installer.
+MishMesh does not reinvent everything. **We connect what already exists:** WiFi mesh, Meshtastic, MeshCore, Reticulum, amateur radio, CB and FM, SMS, the internet and messaging apps, into one network with one simple installer.
 
 ## What we believe
 
@@ -31,9 +31,9 @@ MMN does not reinvent everything. **We connect what already exists:** WiFi mesh,
 ## How it works (in brief)
 
 1. Take an unused, working WiFi router.
-2. Connect a small computer running the MMN software to it.
+2. Connect a small computer running the MishMesh software to it.
 3. The node links to neighbouring nodes (WiFi, LoRa, radio, the internet if available).
-4. The router starts broadcasting an `MMN-xxxx` hotspot.
+4. The router starts broadcasting an `MM-xxxx` hotspot.
 5. Anyone in range can use the independent network: chat, map, local information, gateways to other systems.
 
 ## Who we are talking to
@@ -46,11 +46,11 @@ MMN does not reinvent everything. **We connect what already exists:** WiFi mesh,
 
 ## How you can help
 
-- Put up an MMN node at home, on a roof, at a school or a fire station.
+- Put up a MishMesh node at home, on a roof, at a school or a fire station.
 - Test the range and add your node to the map.
 - Help with code, documentation, translations, antenna and enclosure design.
 - Build a gateway for your technology: Meshtastic, MeshCore, DMR, CB, APRS, SMS.
-- Tell your community about MMN.
+- Tell your community about MishMesh.
 
 ## Further principles
 
@@ -65,7 +65,7 @@ Want more? Add a LoRa module, a CB or amateur radio interface, or a GSM modem to
 
 ## What we do not do
 
-- We do not sell promises. MMN is infrastructure, not an investment product.
+- We do not sell promises. MishMesh is infrastructure, not an investment product.
 - We do not build a network for breaking the law or interfering with other spectrum users.
 - We do not collect user data for sale.
 

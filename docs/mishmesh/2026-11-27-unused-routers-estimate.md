@@ -1,6 +1,6 @@
-# MMN: unused Wi-Fi routers worldwide (estimate, 2026-11-27)
+# MishMesh: unused Wi-Fi routers worldwide (estimate, 2026-11-27)
 
-Order-of-magnitude estimate of how many working Wi-Fi routers sit unused in homes, and how many of them MMN could use without new firmware. Full model with assumptions, ranges, charts and sources: [spreadsheet (EN)](https://docs.google.com/spreadsheets/d/18IXAK-AL6SkNswFpWij04_VIuez-GZylh4jE8JyALT8/edit), [document (EN)](https://docs.google.com/document/d/1CwVSLFvLTLeaBx-r2Y7mXRBBJ5dMzFZTcmTYvWsgKVc/edit).
+Order-of-magnitude estimate of how many working Wi-Fi routers sit unused in homes, and how many of them MishMesh could use without new firmware. Full model with assumptions, ranges, charts and sources: [spreadsheet (EN)](https://docs.google.com/spreadsheets/d/18IXAK-AL6SkNswFpWij04_VIuez-GZylh4jE8JyALT8/edit), [document (EN)](https://docs.google.com/document/d/1CwVSLFvLTLeaBx-r2Y7mXRBBJ5dMzFZTcmTYvWsgKVc/edit).
 
 ## Results (base case, with low-high range)
 
@@ -23,10 +23,10 @@ By technology: Wi-Fi 4 (802.11n) 37%, Wi-Fi 5 (802.11ac) 40%, Wi-Fi 6/6E 19%, Wi
 
 Unused stock = shipments per production year (2003-2026) x share retired by age x share kept at home x share still working. Anchors: ITU 2025 (fixed broadband 20 per 100 people), MIIT (China 691 M), Digitimes Q1 2026 (38.3 M routers), Dell'Oro (>150 M PON ONTs 2024), Parks Associates (71% of US homes use an ISP router, 2025), OpenWrt 25.12 (>2,200 devices), UKE (2,133 fixed ISPs in Poland), BroadbandNow (2,877 US ISPs), WEEE Forum hoarding survey. Values between anchors are estimates.
 
-## What it means for MMN
+## What it means for MishMesh
 
-- A stock router works well as the local hotspot: the MMN mini computer plugs into a LAN port, logs in, sets SSID/channel/password and turns off DHCP.
-- Radio links between nodes must come from the MMN mini computer (built-in or USB Wi-Fi with 802.11s/batman-adv) or Ethernet. Only ~25% of stock routers have client/repeater/WDS mode.
+- A stock router works well as the local hotspot: the MishMesh mini computer plugs into a LAN port, logs in, sets SSID/channel/password and turns off DHCP.
+- Radio links between nodes must come from the MishMesh mini computer (built-in or USB Wi-Fi with 802.11s/batman-adv) or Ethernet. Only ~25% of stock routers have client/repeater/WDS mode.
 - About 19% have a scriptable interface; the rest need per-model web-UI drivers, so start with the 20-30 most common models per country.
 - Accept only routers the user owns: leased ISP hubs may have to be returned.
 
