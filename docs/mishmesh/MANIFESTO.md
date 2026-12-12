@@ -10,7 +10,7 @@ We believe **connectivity is a commons**. It should belong to the people who use
 
 ## What MishMesh Network is
 
-MishMesh Network is an open, grassroots network built by people from what they already own: old WiFi routers, cheap single-board computers, LoRa modules and two-way radios.
+MishMesh Network is an open, grassroots network built by people from what they already own: any unused WiFi router, cheap single-board computers, LoRa modules and two-way radios.
 
 Every MishMesh node broadcasts an `MM-…` hotspot. Anyone who joins it can write, talk and share information with others on the network **privately, free of charge and without an account with any company**. Islands of nodes also work without the internet, so the same network helps in an emergency.
 
@@ -19,7 +19,7 @@ MishMesh does not reinvent everything. **We connect what already exists:** WiFi 
 ## What we believe
 
 1. **Owned by its people.** No company, no shareholders, no central server. Every function works locally and the network belongs to those who run it.
-2. **Anyone can join.** An old router, a Raspberry Pi and a little time are enough to become part of the network.
+2. **Anyone can join.** Any unused router (a spare one, a replaced one, even an old one from a drawer), a Raspberry Pi and a little time are enough to become part of the network.
 3. **Openness.** Code, protocols, documentation and the node map are open. Anyone can inspect, improve and replicate them.
 4. **Bridges, not walls.** A message from Meshtastic should reach MeshCore, an SMS, a radio or a messenger. Technologies should talk to each other.
 5. **Privacy by design.** We encrypt wherever the law allows. We do not collect data we do not need, we do not track anyone and we do not build profiles.
@@ -43,7 +43,7 @@ MishMesh does not reinvent everything. **We connect what already exists:** WiFi 
 - **Community network** builders such as Freifunk and Guifi.net.
 - **Municipalities, fire brigades, emergency services and aid organisations**, for whom a network that also works offline is a useful backup.
 - **Anyone who values privacy** and wants a network that no company controls.
-- **Anyone** with an old router in a drawer who wants to do something good.
+- **Anyone** with an unused router who wants to do something good.
 
 ## How you can help
 
