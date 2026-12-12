@@ -1,5 +1,7 @@
 # MishMesh: old phones as network nodes, radio controllers and antenna stations (2026-12-01)
 
+> **Note (2026-12-12):** the project now says **any unused phone** (a spare, replaced or old one) instead of "old phones". This dated study keeps its original wording; its estimates count usable unused phones, most of which are old.
+
 *Status: analysis and order-of-magnitude estimate. Labels: DATA = published figure with a source, EST = our estimate. App facts were checked on 2026-12-01; app stores change quickly, so re-check before a pilot.*
 
 ## 1. Short answer

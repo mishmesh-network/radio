@@ -11,6 +11,10 @@ Newest entries at the top. Each dated topic has a folder `YYYY-MM-DD <topic>` in
 - `Radio-Archive` (separate folder next to Radio, formerly `_Archiwum duplikatów` inside it): archived duplicates
 - GitHub [`mishmesh-network/radio`](https://github.com/mishmesh-network/radio): English-only summary
 
+## 2026-12-12
+
+- **Message update** (Darek): MishMesh is described first by privacy, no company control, no tracking, free use and shared ownership (offline use is an extra), and hardware as **any** unused router or phone, not "old". Manifesto draft 0.2; dated analyses get a note.
+
 ## 2026-12-10
 
 - **Names unified**: "MMN" is retired. **MishMesh** is used in text and **MM** (`mm`) in technology (names under `*.mm.internal`, `mm-agent`, SSIDs `MM-xxxx`). Element names (Spot, Box, Node, Anchor, Gate, Bridge, Island, Region, Core) are English proper names in every language. Names, abbreviations, glossary and a white-label plan: Drive EN/MishMesh Network/2026-12-10 and PL/MishMesh Network/2026-12-10; glossary in [mishmesh-network/net](https://github.com/mishmesh-network/net/blob/main/docs/glossary.md).
@@ -21,7 +25,7 @@ Newest entries at the top. Each dated topic has a folder `YYYY-MM-DD <topic>` in
 
 ## 2026-12-01
 
-- **Old phones in MMN**: analysis of three roles for unused smartphones (Phone Gate: controller of a LoRa or amateur radio; Phone Spot: local hotspot; Phone Box: phone instead of a Raspberry Pi next to a stock router), the "stronger external antenna" question, Android vs iOS, existing and proposed apps, and an estimate of about 1.0 billion usable old smartphones worldwide (range 0.35 to 2.7 billion, about twice the unused routers). Summary: [docs/mishmesh/2026-12-01-old-phones.md](docs/mishmesh/2026-12-01-old-phones.md). EN and PL documents in MishMash Mesh/2026-12-01 on Drive; new "Old phones" tab in the router estimate spreadsheet.
+- **Unused phones in MMN** (titled "old phones" at the time): analysis of three roles for unused smartphones (Phone Gate: controller of a LoRa or amateur radio; Phone Spot: local hotspot; Phone Box: phone instead of a Raspberry Pi next to a stock router), the "stronger external antenna" question, Android vs iOS, existing and proposed apps, and an estimate of about 1.0 billion usable old smartphones worldwide (range 0.35 to 2.7 billion, about twice the unused routers). Summary: [docs/mishmesh/2026-12-01-old-phones.md](docs/mishmesh/2026-12-01-old-phones.md). EN and PL documents in MishMash Mesh/2026-12-01 on Drive; new "Old phones" tab in the router estimate spreadsheet.
 
 ## 2026-11-27
 
