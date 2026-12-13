@@ -14,14 +14,14 @@ MishMesh Network is an open, grassroots network built by people from what they a
 
 Every MishMesh node broadcasts an `MM-…` hotspot. Anyone who joins it can write, talk and share information with others on the network **privately, free of charge and without an account with any company**. Islands of nodes also work without the internet, so the same network helps in an emergency.
 
-MishMesh does not reinvent everything. **We connect what already exists:** WiFi mesh, Meshtastic, MeshCore, Reticulum, amateur radio, CB and FM, SMS, the internet and messaging apps, into one network with one simple installer.
+MishMesh does not reinvent everything. **We connect what already exists:** WiFi mesh, Meshtastic, MeshCore, Reticulum and other open LoRa networks, amateur radio, CB and FM, SMS, the internet and messaging apps, into one network with one simple installer.
 
 ## What we believe
 
 1. **Owned by its people.** No company, no shareholders, no central server. Every function works locally and the network belongs to those who run it.
 2. **Anyone can join.** Any unused router (a spare one, a replaced one, even an old one from a drawer), a Raspberry Pi and a little time are enough to become part of the network.
 3. **Openness.** Code, protocols, documentation and the node map are open. Anyone can inspect, improve and replicate them.
-4. **Bridges, not walls.** A message from Meshtastic should reach MeshCore, an SMS, a radio or a messenger. Technologies should talk to each other.
+4. **Bridges, not walls.** A message from Meshtastic should reach MeshCore, Reticulum, an SMS, a radio or a messenger. We are open to every communication protocol that is open source and still developed, and anyone can add a bridge to another network.
 5. **Privacy by design.** We encrypt wherever the law allows. We do not collect data we do not need, we do not track anyone and we do not build profiles.
 6. **Honesty about physics.** We tell the truth about range and throughput. Fast locally, slower globally, but something always gets through.
 7. **Respect for the law and the spectrum.** We follow the rules of the radio bands, including amateur and CB. We do not interfere with others.
@@ -39,7 +39,7 @@ MishMesh does not reinvent everything. **We connect what already exists:** WiFi 
 ## Who we are talking to
 
 - **Radio amateurs**, who have built operator-independent communications for a hundred years.
-- The **Meshtastic, MeshCore and Reticulum** communities, who proved that cheap mesh communication works.
+- The **Meshtastic, MeshCore and Reticulum** communities, and the builders of other open mesh projects (LoRa APRS, MeshCom, Freifunk, Briar, Bitchat and more), who proved that cheap mesh communication works.
 - **Community network** builders such as Freifunk and Guifi.net.
 - **Municipalities, fire brigades, emergency services and aid organisations**, for whom a network that also works offline is a useful backup.
 - **Anyone who values privacy** and wants a network that no company controls.
@@ -50,7 +50,7 @@ MishMesh does not reinvent everything. **We connect what already exists:** WiFi 
 - Put up a MishMesh node at home, on a roof, at a school or a fire station.
 - Test the range and add your node to the map.
 - Help with code, documentation, translations, antenna and enclosure design.
-- Build a gateway for your technology: Meshtastic, MeshCore, DMR, CB, APRS, SMS.
+- Build a gateway for your technology: Meshtastic, MeshCore, Reticulum, LoRa APRS, MeshCom, DMR, CB, APRS, SMS or any other open, maintained network.
 - Tell your community about MishMesh.
 
 ## Further principles
