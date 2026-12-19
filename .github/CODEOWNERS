@@ -1,0 +1,5 @@
+# Code owners: the MishMesh Team (GitHub team mishmesh-network/mishmesh-team).
+*          @mishmesh-network/mishmesh-team
+/.github/  @mishmesh-network/mishmesh-team
+/AGENTS.md @mishmesh-network/mishmesh-team
+/CLAUDE.md @mishmesh-network/mishmesh-team

@@ -1,0 +1,8 @@
+# zizmor (https://docs.zizmor.sh) configuration. Every ignore needs a reason.
+rules:
+  dangerous-triggers:
+    ignore:
+      # pull_request_target without checking out or running PR code: it only reads
+      # the base branch and calls the GitHub API (see the headers of both files).
+      - external-pr-gate.yml
+      - pr-review.yml

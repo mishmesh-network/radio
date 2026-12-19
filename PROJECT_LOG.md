@@ -13,7 +13,7 @@ Newest entries at the top. Each dated topic has a folder `YYYY-MM-DD <topic>` in
 
 ## 2026-12-12
 
-- **Message update** (Darek): MishMesh is described first by privacy, no company control, no tracking, free use and shared ownership (offline use is an extra), and hardware as **any** unused router or phone, not "old". Manifesto draft 0.2; dated analyses get a note.
+- **Message update** (MishMesh Team): MishMesh is described first by privacy, no company control, no tracking, free use and shared ownership (offline use is an extra), and hardware as **any** unused router or phone, not "old". Manifesto draft 0.2; dated analyses get a note.
 
 ## 2026-12-10
 
